@@ -10,13 +10,12 @@ body {
 .navbar .nav-link {
   color: rgb(108, 108, 114);
   font-weight: bold;
-  
-  
 }
-.nav-link:hover{
-  color:rgb(73, 146, 209);
+.nav-link:hover {
+  color: rgb(73, 146, 209);
 }
 
+/* PRICING */
 
 .pricing {
   display: flex;
