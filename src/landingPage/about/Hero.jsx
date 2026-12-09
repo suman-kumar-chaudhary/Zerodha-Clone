@@ -1,5 +1,5 @@
 import React from "react";
 function Hero() {
-  return <h1>hfhfhgfkjfkmgjkhfgmkfgjkfg</h1>;
+  return <div className="div">fjjfddjdjdkdjjakkk</div>;
 }
 export default Hero;
